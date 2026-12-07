@@ -4,7 +4,7 @@ import 'package:http/http.dart' as http;
 import '../models/scan_result_data.dart';
 
 class ScanikService {
-  static const String _apiKey = 'AQ.Ab8RN6Jr3N3NZqjtFUONZdCX7qYfZgyZGnYGT0zkTZzNDkCBxQ';
+  static const String _apiKey = 'Gemini_key';
   static const String _endpoint =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent';
 
